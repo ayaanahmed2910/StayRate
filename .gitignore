@@ -1,0 +1,10 @@
+# Build output
+target/
+
+# IntelliJ settings (contains my passwords)
+.idea/
+*.iml
+
+# Secret files and logs
+.env
+*.log
